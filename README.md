@@ -48,6 +48,10 @@ I build full-stack web applications and AI-powered tools that solve real problem
 
 ###  Live Projects
 
+[HungerBytes](https://github.com/MatthewTuurozeeng/hungerbytes) · [Live](https://hungerbytes.mealplan.workers.dev): Human-Computer Interaction course team project
+A web app that cuts the lunch queue at Ashesi's Hallmark Cafeteria. Students order on their phone, get a 5-digit PIN, wait in a virtual queue and get a "come now" alert, while counter, kitchen and admin staff work from live screens. Cut the median counter time from about 45 s to 10 s in mock sessions.
+*Built with: React · TypeScript · Hono · Cloudflare Workers · Durable Objects · D1*
+
 [Opportunity Hub](https://github.com/MatthewTuurozeeng/Opportunity-hub) · [Live](https://opportunity-hub-puce.vercel.app/)
 A platform that collects and organizes my applications for opportunities scholarships, internships, fellowships etc in one place.
 *Built with: React · Supabase*
