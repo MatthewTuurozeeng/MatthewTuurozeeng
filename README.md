@@ -32,15 +32,15 @@ I build full-stack web applications and AI-powered tools that solve real problem
 
 **Languages:** Java · Python · JavaScript · TypeScript · SQL · C++
 
-**Frontend:** React · React Native · Next.js · HTML · CSS · Bootstrap
+**Frontend:** React · React Native · Next.js · HTML · CSS · Tailwind CSS · Bootstrap
 
-**Backend & Cloud:** Supabase · Node.js · Express · REST APIs · JWT Authentication
+**Backend & Cloud:** Supabase · Node.js · Express · Hono · Cloudflare Workers (D1, Durable Objects) · REST APIs · WebSockets · JWT Authentication · PWAs & Web Push · Cloudinary
 
-**Databases:** PostgreSQL · MySQL · MongoDB · ChromaDB . Cloudinary
+**Databases:** PostgreSQL · MySQL · MongoDB · ChromaDB · Drizzle ORM
 
 **AI / ML:** Machine Learning · NLP · RAG · Teachable Machine · Streamlit · Rasa
 
-**Tools:** Git & GitHub · Vite · Vercel · PlantUML · Trello
+**Tools:** Git & GitHub · Vite · Playwright · Vercel · PlantUML · Trello
 
 ---
 
